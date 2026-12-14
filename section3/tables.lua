@@ -2,4 +2,4 @@
 t = {} -- create an empty table
 t[1] = 10
 t[2] = 3
-print(#t)
+print(#t) -- print how many element that it has
