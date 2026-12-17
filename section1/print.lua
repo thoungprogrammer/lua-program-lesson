@@ -10,4 +10,6 @@ if answer == 'y' then
     print("I know you will be like it")
 elseif answer == 'n' then
     print("Practice more time I think you will be like it")
+else
+    print("Please said yes (y) or no (n)")
 end
