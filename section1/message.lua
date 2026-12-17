@@ -1,0 +1,7 @@
+print("This is the message that I send to you")
+print("I want to say that I really miss you ")
+print("I hope you miss me too ")
+print("But I know that you will never be love me again")
+print("All I want in the life is to be with u.")
+print("But now it not like what I want.")
+print("Anyway I want to tell you that I am really love you")
