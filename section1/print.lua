@@ -13,3 +13,5 @@ elseif answer == 'n' then
 else
     print("Please said yes (y) or no (n)")
 end
+
+print("Goodybye bro see you next time")
