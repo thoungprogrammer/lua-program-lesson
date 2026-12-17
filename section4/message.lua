@@ -4,6 +4,4 @@ function my_message()
     print("And this is the last printing")
 end
 
-the_message = my_message()
-
-print(the_message)
+my_message()
