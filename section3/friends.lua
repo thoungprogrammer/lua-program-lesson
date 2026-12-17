@@ -1,3 +1,4 @@
 friends = {}
 friends[1] = "Rady"
-friends[1] = "Chanthoug"
+friends[2] = "Chanthoug"
+friends[3] = "Minea"
