@@ -1,12 +1,10 @@
 function calculateSum(sequence)
     local sum = 0
     for i = 1, #sequence do
-        sum += sequence[i]
+        sum =  sequence[i]
     end
     return sum
 end
 
-io.write("Enter the table of number: ")
-numbers = {}
-numbers = io.read()
-calculateSum(numbers)
+allIndex = calculateSum({2,3,4,5})
+print(allIndex)
