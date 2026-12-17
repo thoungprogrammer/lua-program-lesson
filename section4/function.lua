@@ -11,4 +11,6 @@ f_num = io.read()
 io.write("Enter the second number: ")
 s_num = io.read()
 
-print("The sum between number "..f_num.." and "..s_num.." is " )
+-- call the function and print the result
+sum_num = my_func(f_num,s_num)
+print("The sum between number "..f_num.." and "..s_num.." is "..sum_num)
