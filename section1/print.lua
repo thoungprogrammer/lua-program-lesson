@@ -5,3 +5,7 @@ print("But still I like lua very much")
 
 io.write("Do you like lua (y/n): ")
 answer = io.read()
+
+if answer == 'y' then
+    print("I know you will be like it")
+end
